@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+*.bak
+*~
+.venv*/
+*.xls
+*.xlsx
+*.shp
+*.shx
+*.dbf

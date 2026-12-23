@@ -1,0 +1,22 @@
+[general]
+name=Dr Shp
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+description=Diagnose and repair broken shapefiles: files cut short, .shp/.shx/.dbf out of step, corrupt or empty shapes, damaged headers.
+about=Diagnose explains in plain language what is wrong with a shapefile and changes nothing. Repair writes a new copy in another folder and never touches the original. It reads past damaged stretches of the .shp to save the shapes after them, rebuilds the .shx index, headers and extent, closes open rings, removes corrupt and empty shapes, and repairs the .dbf row count and misplaced end-of-file marks. Attributes are kept only when the evidence shows that rows and shapes still match; otherwise a new id table is written and the original rows are saved beside it, so attributes are not attached to the wrong shapes by guesswork. Work runs in the background and can be cancelled. No external Python packages are needed. Shapes and numbers that are missing from the file cannot be recovered.
+version=0.1.0
+author=Kenneth Nondo
+email=kennethnondo@gmail.com
+homepage=https://github.com/keinny/dr-shp
+repository=https://github.com/keinny/dr-shp
+tracker=https://github.com/keinny/dr-shp/issues
+category=Vector
+icon=icon.png
+tags=shapefile,shapefile repair,repair,fix,corrupt,recover,shp,shx,dbf,data quality
+experimental=True
+deprecated=False
+hasProcessingProvider=no
+server=False
+changelog=
+    0.1.0 (2026-12-23)
+    - First release: diagnose and repair a shapefile.
