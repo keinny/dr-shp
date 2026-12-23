@@ -4,7 +4,7 @@ qgisMinimumVersion=3.22
 qgisMaximumVersion=4.99
 description=Broken shapefile? Dr Shp finds what is wrong, fixes the damage, and removes empty shapes and corrupt geometry. Your original file stays untouched.
 about=Is your shapefile refusing to open, or opening wrongly? Let the doctor see it. DIAGNOSE examines the .shp, .shx and .dbf and tells you in plain language what is wrong, without changing anything. REPAIR fixes damaged shapefiles and saves a healthy copy in a new folder, so your original is never touched. It removes empty shapes and corrupt geometry, rescues the good shapes on both sides of a damaged stretch, rebuilds the .shx index, corrects headers and extent, closes open rings, and fixes the .dbf row count and misplaced end-of-file marks. Your attributes are kept only when the evidence shows that rows and shapes still match. Otherwise you get a new id table with the original rows saved beside it, so attributes are not put on the wrong shapes by guesswork. It works in the background on large files, can be cancelled, and needs no extra Python packages. Shapes and numbers that are no longer in the file cannot be recovered, so compare the result with a source you trust.
-version=1.1.0
+version=1.1.1
 author=Kenneth Nondo
 email=kennethnondo@gmail.com
 homepage=https://github.com/keinny/dr-shp
@@ -18,7 +18,9 @@ deprecated=False
 hasProcessingProvider=no
 server=False
 changelog=
+    1.1.1 (2026-12-23)
+    - Cleared a finding of the QGIS security scan in the test code. The plugin itself is unchanged.
     1.1.0 (2026-12-23)
-    - First public release. Clearer description; no longer marked experimental.
+    - Clearer description; no longer marked experimental.
     0.1.0 (2026-12-23)
     - Test version: diagnose and repair a shapefile.

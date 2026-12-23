@@ -83,7 +83,8 @@ def read_dbf(path):
         fields.append((data[pos:pos + 11].strip(b"\0").decode(), offset, data[pos + 16]))
         offset += data[pos + 16]
         pos += 32
-    assert offset == size and len(data) == head + n * size + 1
+    if offset != size or len(data) != head + n * size + 1:
+        raise ValueError("the table does not have the size its header promises")
     return [{name: data[head + i * size + o:head + i * size + o + w].decode().strip() for name, o, w in fields}
             for i in range(n)]
 
