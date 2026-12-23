@@ -1,6 +1,8 @@
 # Dr Shp
 
-A QGIS plugin that diagnoses and repairs broken shapefiles.
+**Broken shapefile? Let the doctor see it.** Dr Shp finds what is wrong, fixes the
+damage, and removes empty shapes and corrupt geometry. Your original file stays
+untouched.
 
 A shapefile is really several files that must agree shape for shape: `.shp`
 (geometry), `.shx` (index) and `.dbf` (attributes). An interrupted save, a USB
@@ -11,9 +13,8 @@ layer opens wrongly or not at all.
 
 From QGIS (once it is published):
 
-1. *Plugins → Manage and Install Plugins → Settings*, tick *Show also
-   experimental plugins*.
-2. Search for **Dr Shp** under *All* and click *Install Plugin*.
+1. *Plugins → Manage and Install Plugins → All*.
+2. Search for **Dr Shp** and click *Install Plugin*.
 
 From a ZIP file: *Plugins → Manage and Install Plugins → Install from ZIP*.
 

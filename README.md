@@ -1,7 +1,10 @@
 # Dr Shp
 
-A free QGIS plugin that finds out what is wrong with a broken shapefile and
-writes a repaired copy, without touching the original.
+**Broken shapefile? Let the doctor see it.** Dr Shp finds what is wrong, fixes the
+damage, and removes empty shapes and corrupt geometry. Your original file stays
+untouched.
+
+A free plugin for QGIS 3.22 and newer, including QGIS 4.
 
 ![The Dr Shp window](docs/screenshot.png)
 
